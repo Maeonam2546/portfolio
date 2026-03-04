@@ -1,0 +1,121 @@
+:root {
+    --pastel-pink: #FFD1DC;
+    --pastel-blue: #BFEAF5;
+    --pastel-yellow: #FFF9C4;
+    --white: #ffffff;
+    --dark-text: #444;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    font-family: 'Kanit', sans-serif;
+    background-color: #fdfdfd;
+    margin: 0;
+    color: var(--dark-text);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background: var(--white);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.lang-switch button {
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-family: 'Kanit';
+    font-weight: 600;
+    color: #bbb;
+}
+
+.lang-switch button.active { color: #ff8fab; }
+
+/* Header */
+header {
+    background: linear-gradient(135deg, var(--pastel-blue), var(--pastel-pink));
+    padding: 40px 0;
+    text-align: center;
+}
+
+.header-content {
+    display: flex;
+    flex-direction: column; /* Mobile first: แนวตั้ง */
+    align-items: center;
+    gap: 20px;
+}
+
+.profile-img img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    border: 5px solid white;
+    object-fit: cover;
+}
+
+/* Cards */
+.card {
+    background: white;
+    margin: 20px 0;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-top: 5px solid var(--pastel-yellow);
+}
+
+h2 {
+    color: #ff8fab;
+    font-size: 1.4rem;
+    margin-top: 0;
+}
+
+/* Grid Layouts */
+.responsive-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Mobile: 1 คอลัมน์ */
+    gap: 0 20px;
+}
+
+.experience-grid {
+    display: grid;
+    grid-template-columns: 1fr; /* Mobile: 1 คอลัมน์ */
+    gap: 15px;
+}
+
+.exp-item {
+    background: #fffcf0;
+    padding: 15px;
+    border-radius: 10px;
+    border-left: 4px solid var(--pastel-blue);
+}
+
+/* --- Responsive สำหรับ PC (หน้าจอใหญ่กว่า 768px) --- */
+@media (min-width: 768px) {
+    .header-content {
+        flex-direction: row; /* PC: แนวนอน */
+        text-align: left;
+    }
+
+    .responsive-grid {
+        grid-template-columns: 1fr 1fr; /* PC: 2 คอลัมน์ */
+    }
+
+    .experience-grid {
+        grid-template-columns: 1fr 1fr; /* PC: 2 คอลัมน์ */
+    }
+}

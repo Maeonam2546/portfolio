@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vimonnut Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">Portfolio</div>
+        <div class="lang-switch">
+            <button onclick="changeLang('th')" id="btn-th" class="active">TH</button>
+            <span>|</span>
+            <button onclick="changeLang('en')" id="btn-en">EN</button>
+        </div>
+    </nav>
+
+    <header>
+        <div class="container header-content">
+            <div class="profile-img">
+                <img src="profile.webp" alt="Profile Image"> </div>
+            <div class="profile-text">
+                <h1 id="name">วิมลณัฐ ผลสิน (แจน)</h1>
+                <p id="contact">📞 <a href="tel:+66907062926" style="text-decoration: none; color: var(--dark-text);">(+66) 90-7062926</a> | ✉️ <a href="mailto:Vimonnut2546@gmail.com" style="text-decoration: none; color: var(--dark-text);">Vimonnut2546@gmail.com</a></p> 
+                <p id="address">📍 2999/374 คอนโดเซียล่าศรีปทุม ถนนนหลโยธิน แขวงลาดยาว เขตจตุจักร กรุงเทพมหานคร 10900</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h2 id="title-about">เกี่ยวกับฉัน</h2>
+            <p id="desc-about">นักศึกษาชั้นปีที่ 3 คณะดิจิทัลมีเดีย สาขาการออกแบบอินเทอร์แอคทีฟและเกม...</p>
+        </section>
+
+        <div class="responsive-grid">
+            <section class="card">
+            <h2 id="title-edu">ประวัติการศึกษา</h2>
+            <ul id="list-edu" class="list-styled">
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2 id="title-tech">ทักษะด้านเทคนิค</h2>
+                <ul id="list-tech" class="skill-list">
+                    <li>Adobe Premiere Pro</li>
+                    <li>Adobe PAfter Effects</li>
+                    <li>Canva</li>
+                    <li>Microsoft Office (Word,Excel,PowerPoint)</li>
+                    <li>พัฒนา AR Effect ด้วย Lens Studio</li>
+                    <li>การจัดกิจกรรม Esports และ Event Coordination</li>
+                </ul>
+            </section>
+        </div>
+
+        <section class="card">
+            <h2 id="title-exp">ประสบการณ์กิจกรรมและอีเวนต์</h2>
+            <div class="experience-grid" id="exp-grid">
+                </div>
+        </section>
+
+        <div class="responsive-grid">
+            <section class="card">
+                <h2 id="title-soft">ทักษะด้านบุคคลและการทำงาน</h2>
+                <ul id="list-soft" class="skill-list">
+                    </ul>
+            </section>
+
+            <section class="card">
+                <h2 id="title-lang">ทักษะด้านภาษา</h2>
+                <ul id="list-lang" class="skill-list">
+                    </ul>
+            </section>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
